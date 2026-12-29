@@ -7,6 +7,7 @@ A Spring Boot REST API for managing products. It supports CRUD, paging, input va
 Java 21, Spring Boot 4.2.1, Spring Data JPA, Bean Validation and file-backed H2 power the API.
 
 ## Request flow
+![Fake Store API request flow](api-request-flow.png)
 
 `Client -> ProductController -> validation -> ProductService -> ProductRepository -> H2 -> response`
 
